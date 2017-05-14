@@ -8,7 +8,7 @@ Mles data structure is based on CBOR (Concise Binary Object Representation). It 
 
 Mles servers can be connected together by defining peer servers. This provides a simple but yet powerful way to distribute data between servers.
 
-Mles example client provides also simple WebSocket proxy implementation.
+Mles example client provides also simple WebSocket proxy implementation which allows to use Mles without opening additional public ports, if that is not in some cases feasible.
 
 For more information about Mles reference implementation, see https://github.com/jq-rs/mles-rs/blob/master/README.md.
 
