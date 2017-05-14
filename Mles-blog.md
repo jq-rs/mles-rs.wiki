@@ -1,5 +1,5 @@
 
-## Mles - a way to distribute data efficiently
+## Mles - a new protocol implementation on Rust
 
 jq-rs, 14.5.2017
 
