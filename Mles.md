@@ -22,7 +22,7 @@ Services that would have most benefit of the Mles could be e.g. IoT telemetry an
 
 In the future reference implementation may be enhanced with new services, e.g. means to do hitless server upgrade with peer server backup support or assisting client. Even more scalable multi-core versions could be provided as a separate release although current implementation should scale very well on most use cases with proper distribution. 
 
-Changes to protocol itself are not expected (or even preferred in any way) as a simple protocol means lightweight, understandable and fast service.
+Changes to protocol itself are not allowed as a simple protocol means lightweight, understandable and fast service.
 
 On client side of course any new type of service can be introduced as a 2nd level service.
 
