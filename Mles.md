@@ -10,7 +10,7 @@ Mles servers can be connected together by defining peer servers. This provides a
 
 Mles example client provides also simple WebSocket proxy implementation.
 
-For more information about Mles reference implementation, see https://github.com/jq-rs/mles-rs/blob/master/README.md for more information.
+For more information about Mles reference implementation, see https://github.com/jq-rs/mles-rs/blob/master/README.md.
 
 ## Use cases
 
