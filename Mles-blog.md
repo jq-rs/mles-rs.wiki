@@ -1,7 +1,7 @@
 
 ## Mles - a way to distribute data efficiently
 
-14.5.2017
+jq-rs, 14.5.2017
 
 I have followed the path of Rust from early days with enthusiasm. As my own background is mostly C-language oriented, with emphasis on networking, I think I have some insight to all the problems C has, it indeed being "a quirky, flawed and enormous success" [1]. There is a tremendous effort of running additional tools to at least somewhat guarantee that large programs do what they are supposed to, if they are written with C. Selecting C-languange as a primary language to implement almost anything nowadays does not make sense, if we would have an option. And we have: Rust as a safe and concurrent systems language is a very good such option, solving most of the C-problems at compile time. And with the zero-overhead combining C-programs and Rust-programs, even more so.
 
