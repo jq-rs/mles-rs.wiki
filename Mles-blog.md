@@ -13,8 +13,9 @@ As my final goal was fully non-blocking and lock-free server implementation, I q
 
 Today, I think I am close to a 1.0 release of Mles reference implementation and Mles protocol. All relevant features are implemented and additional WebSocket proxy support was added in the last days, which will make the implementation maybe more relevant to users which have already WebSocket clients available. I'll publish alpha-release in the near weeks/months, if nothing major comes up. Feel free to try them and give feedback! You can find more info at http://mles.io
 
-I really enjoyed the journey and Rust will be my number one choice in the future to almost any task. During the journey, the absolutely great thing was the Rust community! Thanks to all that helped, e.g. on the IRC and Gitter channels. The Rust Book is awesome! The answers to Stackoverflow and Reddit are also just wonderful and complete for Rust, grand stuff. Special thanks in no particular order to @pyfisch, @carllerche and @tanriol, you made the difference, I really appreciate it!
+I really enjoyed the journey and Rust will be my number one choice in the future to almost any task. During the journey, the absolutely great thing was the Rust community! Thanks to all that helped, e.g. on the IRC and Gitter channels. The Rust Book [2] is awesome! The answers to Stackoverflow and Reddit are also just wonderful and complete for Rust, grand stuff. Special thanks in no particular order to @pyfisch, @carllerche and @tanriol, you made the difference, I really appreciate it!
 
 ## References
 
- 1. The Development of the C Language, Dennis M. Ritchie
+ 1. The Development of the C Language, Dennis M. Ritchie, http://heim.ifi.uio.no/inf2270/programmer/historien-om-C.pdf
+ 2. The Rust Programming Language, https://doc.rust-lang.org/book/
