@@ -14,9 +14,9 @@ For more information about Mles reference implementation, see https://github.com
 
 ## Use cases
 
-Often it is important that any data can be distributed in a scalable and authenticated but still reliable way. These services can take advantage using Mles as a backbone service. In a common case a client is connected directly to a server or there are two servers, public Internet level server and internal network server where clients are connected.
+Often it is important that any data can be distributed in a scalable and properly authenticated but still reliable way. These services can take advantage using Mles as a backbone service. In a common case a client is connected directly to a public server. In another common case there are two servers, one public server and one internal server and clients connect to the internal server.
 
-Such services could be e.g. IoT telemetry and configuration distribution. For a giant large scale services, such data distribution combined with a proper TCP offload engine (TOE) could provide a very lightweight distributed service or telemetry collection on any device.
+Services that would have most benefit of the Mles could be e.g. IoT telemetry and configuration distribution. For a giant large scale services, such data distribution combined with a proper TCP offload engine (TOE) could provide a very scalable distributed service or telemetry collection between any number of devices and servers.
 
 ## Future development
 
