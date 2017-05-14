@@ -20,7 +20,7 @@ Such services could be e.g. IoT telemetry and configuration distribution. For a 
 
 ## Future development
 
-In the future reference implementation may be enhanced with new services, e.g. means to do hitless server upgrade with peer server backup support or assisting client. 
+In the future reference implementation may be enhanced with new services, e.g. means to do hitless server upgrade with peer server backup support or assisting client. Even more scalable multi-core versions could be provided as a separate release although current implementation should scale very well on most use cases with proper distribution. 
 
 Changes to protocol itself are not expected (or even preferred in any way) as a simple protocol means lightweight, understandable and fast service.
 
