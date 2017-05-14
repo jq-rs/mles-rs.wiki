@@ -1,6 +1,6 @@
 ## Mles Overview
 
-**Mles** (_Modern Lightweight channEl Service_) is a lightweight, robust and blazingly fast authenticated distributed publish/subscribe data service based on Rust, Tokio and Serde. It works seamlessly with IPv4 or IPv6 on TCP, which provides its reliable data transfer backbone.
+**Mles** (_Modern Lightweight channEl Service_) is a lightweight, robust and blazingly fast authenticated distributed publish/subscribe data service based on Rust (a safe, concurrent and fast systems language), Tokio (asynchronous I/O for Rust) and Serde CBOR (Serialization framework for Rust with CBOR). It works seamlessly with IPv4 or IPv6 on TCP, which provides its reliable data transfer backbone.
 
 Mles is based on _Mles protocol_ (IANA port# 8077) which has a lightweight header structure with SipHash based authentication. The reference server implementation is lock-free (no blocking!) and supports strong session authentication between Mles client and server. With its two layer authentication scheme (1st level: server-client, 2nd level: client-client) it provides possibility for clients to authenticate each others independently from servers and also to build any additional protocol over Mles they may need. 
 
